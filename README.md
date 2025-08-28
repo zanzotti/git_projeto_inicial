@@ -1,115 +1,26 @@
-# nome_do_projeto
+# Jogo do Número Secreto
 
-descricao_do_projeto
+Este é um jogo simples de adivinhação de números desenvolvido com HTML, CSS e JavaScript. O objetivo do jogador é adivinhar um número secreto gerado aleatoriamente.
 
-Esse projeto foi criado por <NOME_DO_TIME ou NOME_DAS_PESSOAS>
+## Funcionalidades
 
-# Contexto
-> **Note**
-> Uma descrição do serviço, por exemplo: "project_name é um serviço de..."
+- Geração de um número secreto aleatório entre 1 e 100.
+- Feedback para o jogador, informando se o número secreto é maior ou menor que o chute.
+- Contagem do número de tentativas.
+- Possibilidade de reiniciar o jogo.
+- Utilização da API de Text-to-Speech do navegador para uma experiência mais interativa.
 
-# Que problema(s) tenta resolver?
-> **Note**
-> Descrever com detalhes o que este serviço está tentando resolver
+## Como Jogar
 
-# Principais funcionalidades
-> **Note**
-> Descrever quais as principais funcionalidades do serviço
+1. Abra o arquivo `index.html` em seu navegador.
+2. Insira um número entre 1 e 100 no campo de entrada.
+3. Clique no botão "Chutar".
+4. Siga as instruções na tela até adivinhar o número secreto.
+5. Para começar um novo jogo, clique no botão "Novo jogo".
 
-# Arquitetura
-> **Note**
-> Existem processos, serviços ou componentes envolvidos? Como eles se encaixam?
-> Existem requisitos ambientais (AWS) ou de apoio (Kafka, Zookeeper)?
->
-> Diagramas são bem-vindos aqui. Busque usar a [integração entre Github e Mermaid](https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/)
+## Estrutura do Projeto
 
-```mermaid
-  graph TD;
-      A-->B;
-      A-->C;
-      B-->D;
-      C-->D;
-```
-
-# Escopo do serviço
-
-## Este serviço é indicado para:
-> **Note**
-> Em que circunstâncias este serviço é adequado? Por que?
-
-## Este serviço NÃO é indicado para:
-> **Note**
-> Em que circunstâncias este serviço não é adequado? Por que?
-
-# Alternativas
-> **Note**
-> Existem serviços alternativos no mesmo espaço?
-> O que os difere?
-
-# Outras características relevantes
-> **Note**
-> Liste aspectos operacionais (latência, escalabilidade, segurança) que devem ser destacados
-
-# Recursos
-> **Note**
-> Links externos, documentações, referências etc
-
-# Execução do projeto e configuração de ambiente
-
-## Requisitos
-- `Fastify ^4.3.0`
-- `Node.js 16 LTS or later`
-
-## Code Style
-
-* Check [TypeScript Code Style Best Practices Recommendations](https://google.github.io/styleguide/tsguide.html)
-
-## Linting
-
-### List issues
-
-```bash
-$ yarn lint
-```
-
-### Fix issues
-
-```bash
-$ yarn lint:fix
-```
-
-## Testing
-
-### Run all tests:
-
-```bash
-$ yarn test
-```
-### Run autotest
-
-```bash
-$ yarn test:watch
-```
-
-### Unit tests
-
-```bash
-$ yarn unit
-```
-
-### Integration tests
-
-```bash
-$ yarn integration
-```
-
-## Running
-
-```bash
-$ git clone git@github.com:flash-tecnologia/project_name.git
-$ cd project_name
-$ yarn
-$ yarn dev
-```
-
-If everything went well you can play here -> http://localhost:3000/docs
+- `index.html`: A estrutura principal da página do jogo.
+- `style.css`: O arquivo de estilos para a aparência do jogo.
+- `app.js`: O arquivo com a lógica do jogo.
+- `img/`: O diretório que contém as imagens utilizadas no jogo.
